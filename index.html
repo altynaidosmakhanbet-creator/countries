@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: #faf7f7;
+      }
+      .top {
+        display: flex;
+        width: 100%;
+        height: 40px;
+        align-items: center;
+        border-bottom: 1px solid gray;
+        background-color: #fff;
+      }
+      .right {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-left: 1000px;
+      }
+      .input {
+        width: 400px;
+        height: 40px;
+        margin-top: 20px;
+        margin-left: 20px;
+        border-radius: 10px;
+        border: none;
+      }
+      .search {
+        display: flex;
+        align-items: center;
+      }
+      .country {
+        margin-left: 800px;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 40px;
+        padding: 40px;
+        width: 1200px;
+        height: 600px;
+      }
+      .card1 {
+        display: grid;
+        grid-column: 1/2;
+        grid-row: 1/2;
+        background-color: white;
+        width: 300px;
+        height: 400px;
+      }
+      .card2 {
+        display: grid;
+        grid-column: 2/3;
+        grid-row: 1/2;
+        background-color: white;
+        width: 300px;
+        height: 400px;
+      }
+      .card3 {
+        display: grid;
+        grid-column: 3/4;
+        grid-row: 1/2;
+        background-color: white;
+        width: 300px;
+        height: 400px;
+      }
+      .card4 {
+        display: grid;
+        grid-column: 4/5;
+        grid-row: 1/2;
+        background-color: white;
+        width: 300px;
+        height: 400px;
+      }
+      .card5 {
+        display: grid;
+        grid-column: 1/2;
+        grid-row: 2/3;
+        background-color: white;
+        width: 300px;
+        height: 400px;
+      }
+      .card6 {
+        display: grid;
+        grid-column: 2/3;
+        grid-row: 2/3;
+        background-color: white;
+        width: 300px;
+        height: 400px;
+      }
+      .card7 {
+        display: grid;
+        grid-column: 3/4;
+        grid-row: 2/3;
+        background-color: white;
+        width: 300px;
+        height: 400px;
+      }
+      .card8 {
+        display: grid;
+        grid-column: 4/5;
+        grid-row: 2/3;
+        background-color: white;
+        width: 300px;
+        height: 400px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <h2 style="margin-left: 20px">Where in the world?</h2>
+      <div class="right">
+        <img
+          src="moon Background Removed.png"
+          alt=""
+          style="width: 40px; height: 40px"
+        />
+        <p>Dark Mode</p>
+      </div>
+    </div>
+    <div class="search">
+      <input type="text" placeholder="Search for a country..." class="input" />
+      <div class="country">
+        <select
+          style="
+            width: 150px;
+            height: 30px;
+            border-radius: 10px;
+            padding: 5px;
+            border: none;
+          "
+        >
+          <option value="">Filter by Region</option>
+          <option value="Africa">Africa</option>
+          <option value="Americas">Americas</option>
+          <option value="Asia">Asia</option>
+          <option value="Europe">Europe</option>
+          <option value="Oceania">Oceania</option>
+        </select>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card1">
+        <img src="Flag_of_Germany.svg.png" alt="" style="width: 300px" />
+        <h3>Germany</h3>
+        <p>Population: 81,770,900</p>
+        <p>Region: Europe</p>
+        <p>Capital: Berlin</p>
+      </div>
+      <div class="card2">
+        <img src="usa.png" alt="" style="width: 300px" />
+        <h3>United States of America</h3>
+        <p>Population: 67,022,000</p>
+        <p>Region: Europe</p>
+        <p>Capital: Paris</p>
+      </div>
+      <div class="card3">
+        <img src="Flag_of_Brazil.svg.png" alt="" style="width: 300px" />
+        <h3>Brazil</h3>
+        <p>Population: 211,000,000</p>
+        <p>Region: Americas</p>
+        <p>Capital: Brasília</p>
+      </div>
+      <div class="card4">
+        <img src="Flag_of_Iceland.png" alt="" style="width: 300px" />
+        <h3>Iceland</h3>
+        <p>Population: 366,425</p>
+        <p>Region: Europe</p>
+        <p>Capital: Reykjavik</p>
+      </div>
+      <div class="card5">
+        <img src="Flag-Afghanistan.webp" alt="" style="width: 300px" />
+        <h3>Afghanistan</h3>
+        <p>Population: 38,928,000</p>
+        <p>Region: Asia</p>
+        <p>Capital: Kabul</p>
+      </div>
+      <div class="card6">
+        <img src="Flag_of_Åland.png" alt="" style="width: 300px" />
+        <h3>Åland Islands</h3>
+        <p>Population: 29,884</p>
+        <p>Region: Europe</p>
+        <p>Capital: Mariehamn</p>
+      </div>
+      <div class="card7">
+        <img src="Flag_of_Albania.svg.png" alt="" style="width: 300px" />
+        <h3>Albania</h3>
+        <p>Population: 2,877,797</p>
+        <p>Region: Europe</p>
+        <p>Capital: Tirana</p>
+      </div>
+      <div class="card8">
+        <img src="Flag_of_Algeria.svg.webp" alt="" style="width: 300px" />
+        <h3>Algeria</h3>
+        <p>Population: 43,851,044</p>
+        <p>Region: Africa</p>
+        <p>Capital: Algiers</p>
+      </div>
+    </div>
+  </body>
+</html>
